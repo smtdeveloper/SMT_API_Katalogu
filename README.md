@@ -1,73 +1,65 @@
-# React + TypeScript + Vite
+# SMT API Kataloğu 🌐
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Ücretsiz & ücretli REST / SOAP API’leri keşfet, filtrele, favori listele — tek bir arayüzden yönet.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔥 Neden SMT API Kataloğu?
 
-## React Compiler
+Bir geliştirici olarak sürekli aklımda olan soru:  
+> “Hangi API ücretsiz? Hangisi ücretli? Dokümantasyonu nerede?”  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+SMT API Kataloğu, bu soruya odaklanan, açık kaynak bir rehber.  
+- REST / SOAP API’leri **tek ekranda**  
+- Kategori / fiyat / protokol ile **arama & filtreleme**  
+- Her API için: kısa tanım, base URL, örnek endpoint + fetch kodu  
+- Modern UI: React + Tailwind v4  
 
-## Expanding the ESLint configuration
+Bu sadece başlangıç. Hedefimiz: herkesin başvuru kaynağı olacak dev bir API rehberi.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠 Özellikler
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Mevcut
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- Ücretsiz & ücretli API’leri tek ekranda görüntüleme  
+- Arama & filtreleme (kategori, protokol, fiyat tipi)  
+- API detay sayfası: tanım, base URL, örnek endpoint ve fetch snippet  
+- Temiz, responsive UI (React + Tailwind)  
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Gelecek Planlar
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- Favori API listesi / bookmark  
+- Kullanım istatistikleri (kaç çağrı, popüler API’ler vs.)  
+- Topluluk puanlama & yorum sistemi  
+- Yeni API kategorileri & entegrasyonlar  
+- Tema / dark mode  
+- API performans metriği (latency, uptime vb.)  
+- Export / share API listeleri (JSON, CSV)  
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+## 🚀 Başlangıç (Local Çalıştırma)
+
+### Gereksinimler
+
+- Node.js (≥ 18)  
+- npm veya yarn  
+
+### Kurulum & Çalıştırma
+
+```bash
+# Repo’yu klonla
+git clone https://github.com/smtdeveloper/SMT_API_Katalogu.git
+cd SMT_API_Katalogu
+
+# Bağımlılıkları yükle
+npm install
+# veya
+yarn install
+
+# Geliştirme modunda başlat
+npm run dev
+# veya
+yarn dev
