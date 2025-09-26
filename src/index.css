@@ -1,0 +1,13 @@
+/* Tailwind v4 */
+@import "tailwindcss";
+
+/* (İsteğe bağlı) ufak global dokunuşlar, renk/yerleşim ZORLAMAZ */
+html, body, #root {
+  height: 100%;
+}
+
+/* İstersen bu iki satırı da ekleyebilirsin, görsel kalite için: */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
